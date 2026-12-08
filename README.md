@@ -1,6 +1,6 @@
 # Talento ITESI · Portafolio del equipo
 
-Portafolio estático para cinco estudiantes del ITESI. La portada presenta al equipo y un proyecto por integrante; cada perfil incluye especialidad, tres proyectos, contacto directo y contacto directo.
+Portafolio estático para cinco estudiantes del ITESI. La portada presenta al equipo y un proyecto por integrante; cada perfil incluye especialidad, tres proyectos, contacto directo.
 
 ## Estructura
 
